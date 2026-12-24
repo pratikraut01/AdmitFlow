@@ -18,4 +18,4 @@ College Admissions Management System for **Ahilya College of Pharmacy** (B.Pharm
 
 ## Documents
 
-- `docs/AdmitFlow Design Document.docx` — Admissions Process Design Document & Decision Log (for client approval)
+- `docs/AdmitFlow Design Document.docx` — Admissions Process Design Document & Decision Log
