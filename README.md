@@ -11,10 +11,10 @@ College Admissions Management System for **Ahilya College of Pharmacy** (B.Pharm
 | Area | Owner |
 |---|---|
 | Applications and document verification | Kummithi Indumathi |
-| Data model and backend | Patel Vaibhav Mukeshkumar |
-| Eligibility, merit and tie-breaking rules | Pratik Raut |
+| Data model and backend | Pratik Raut |
+| Eligibility, merit and tie-breaking rules | Kummithi Indumathi |
 | Seat allotment and admission rounds | Dhiraj Gawade |
-| Security, notifications, screens and deployment | Kummithi Indumathi |
+| Security, notifications, screens and deployment | Patel Vaibhav Mukeshkumar |
 
 ## Documents
 
